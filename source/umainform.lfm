@@ -1,0 +1,489 @@
+object mainform: Tmainform
+  Left = 762
+  Height = 540
+  Top = 125
+  Width = 356
+  HelpType = htKeyword
+  AllowDropFiles = True
+  BorderIcons = [biSystemMenu, biMinimize]
+  Caption = 'mainform'
+  ClientHeight = 540
+  ClientWidth = 356
+  Constraints.MinHeight = 527
+  Constraints.MinWidth = 346
+  Menu = MainMenu1
+  Position = poScreenCenter
+  ShowHint = True
+  LCLVersion = '5.99.0.0'
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  OnDropFiles = FormDropFiles
+  OnMouseEnter = RestoreStatusBar
+  OnMouseLeave = RestoreStatusBar
+  OnShow = FormShow
+  object cmd_OpenMP3: TButton
+    Left = 16
+    Height = 25
+    Hint = 'Select an Mp3 file to convert'
+    Top = 16
+    Width = 85
+    Caption = 'Open MP3'
+    TabOrder = 0
+    OnClick = cmd_OpenMP3Click
+    OnMouseEnter = HintToStatusBar
+    OnMouseLeave = RestoreStatusBar
+  end
+  object cmd_CloseApp: TBitBtn
+    Left = 266
+    Height = 30
+    Hint = 'Close this Application'
+    Top = 480
+    Width = 75
+    Anchors = [akRight, akBottom]
+    DefaultCaption = True
+    Kind = bkClose
+    ModalResult = 11
+    TabOrder = 1
+    OnMouseEnter = HintToStatusBar
+    OnMouseLeave = RestoreStatusBar
+  end
+  object lbl_Infile: TLabel
+    Left = 112
+    Height = 15
+    Hint = 'Original File'
+    Top = 377
+    Width = 97
+    Caption = 'No file opened yet'
+    OnMouseEnter = HintToStatusBar
+    OnMouseLeave = RestoreStatusBar
+  end
+  object cmd_ConvertWAV: TButton
+    Left = 144
+    Height = 25
+    Hint = 'Convert the selected audio file to a WAV file'
+    Top = 80
+    Width = 122
+    Caption = 'Convert to (WAV)'
+    Enabled = False
+    TabOrder = 2
+    OnClick = cmd_ConvertWAVClick
+    OnMouseEnter = HintToStatusBar
+    OnMouseLeave = RestoreStatusBar
+  end
+  object lbl_Outfile: TLabel
+    Left = 112
+    Height = 15
+    Hint = 'Converted File'
+    Top = 409
+    Width = 110
+    Caption = 'No file converted yet'
+    OnMouseEnter = HintToStatusBar
+    OnMouseLeave = RestoreStatusBar
+  end
+  object cmd_playOutPut: TButton
+    Left = 16
+    Height = 25
+    Hint = 'Play converted file'
+    Top = 400
+    Width = 85
+    Caption = 'Play!'
+    Enabled = False
+    TabOrder = 3
+    OnClick = cmd_playOutPutClick
+    OnMouseEnter = HintToStatusBar
+    OnMouseLeave = RestoreStatusBar
+  end
+  object img_Icon: TImage
+    Left = 290
+    Height = 48
+    Hint = 'Audio Converter written by minesadorada@Lazarus Forum'
+    Top = 16
+    Width = 48
+    Anchors = [akTop, akRight]
+    StretchOutEnabled = False
+    StretchInEnabled = False
+    OnMouseEnter = HintToStatusBar
+    OnMouseLeave = RestoreStatusBar
+  end
+  object cmd_OpenFLAC: TButton
+    Left = 16
+    Height = 25
+    Hint = 'Select a FLAC file to convert'
+    Top = 48
+    Width = 85
+    Caption = 'Open FLAC'
+    TabOrder = 4
+    OnClick = cmd_OpenFLACClick
+    OnMouseEnter = HintToStatusBar
+    OnMouseLeave = RestoreStatusBar
+  end
+  object cmd_ConvertMP3: TButton
+    Left = 144
+    Height = 25
+    Hint = 'Convert the selected audio file to an MP3 file'
+    Top = 16
+    Width = 122
+    Caption = 'Convert  to (MP3)'
+    Enabled = False
+    TabOrder = 5
+    OnClick = cmd_ConvertMP3Click
+    OnMouseEnter = HintToStatusBar
+    OnMouseLeave = RestoreStatusBar
+  end
+  object cmd_OpenWAV: TButton
+    Left = 16
+    Height = 25
+    Hint = 'Select a WAV file to convert'
+    Top = 80
+    Width = 85
+    Caption = 'Open WAV'
+    TabOrder = 6
+    OnClick = cmd_OpenWAVClick
+    OnMouseEnter = HintToStatusBar
+    OnMouseLeave = RestoreStatusBar
+  end
+  object cmd_OpenOGG: TButton
+    Left = 16
+    Height = 25
+    Hint = 'Select an OGG file to convert'
+    Top = 112
+    Width = 85
+    Caption = 'Open OGG'
+    TabOrder = 7
+    OnClick = cmd_OpenOGGClick
+    OnMouseEnter = HintToStatusBar
+    OnMouseLeave = RestoreStatusBar
+  end
+  object sb: TStatusBar
+    Left = 0
+    Height = 23
+    Top = 517
+    Width = 356
+    Panels = <>
+  end
+  object cmd_OpenFolder: TButton
+    Left = 16
+    Height = 30
+    Hint = 'Open File manager to see file'
+    Top = 480
+    Width = 152
+    Anchors = [akLeft, akBottom]
+    Caption = 'Show Output Folder'
+    Enabled = False
+    TabOrder = 9
+    Visible = False
+    OnClick = cmd_OpenFolderClick
+    OnMouseEnter = HintToStatusBar
+    OnMouseLeave = RestoreStatusBar
+  end
+  object cmd_ConvertFLAC: TButton
+    Left = 144
+    Height = 25
+    Hint = 'Convert the selected audio file to a FLAC file'
+    Top = 48
+    Width = 122
+    Caption = 'Convert to (FLAC)'
+    Enabled = False
+    TabOrder = 10
+    OnClick = cmd_ConvertFLACClick
+    OnMouseEnter = HintToStatusBar
+    OnMouseLeave = RestoreStatusBar
+  end
+  object cmd_ConvertOGG: TButton
+    Left = 144
+    Height = 25
+    Hint = 'Convert the selected audio file to an OGG file'
+    Top = 112
+    Width = 122
+    Caption = 'Convert to (OGG)'
+    Enabled = False
+    TabOrder = 11
+    OnClick = cmd_ConvertOGGClick
+    OnMouseEnter = HintToStatusBar
+    OnMouseLeave = RestoreStatusBar
+  end
+  object cmd_OpenAIFF: TButton
+    Left = 16
+    Height = 25
+    Hint = 'Select an AIFF file to convert'
+    Top = 144
+    Width = 85
+    Caption = 'Open AIFF'
+    TabOrder = 12
+    OnClick = cmd_OpenAIFFClick
+    OnMouseEnter = HintToStatusBar
+    OnMouseLeave = RestoreStatusBar
+  end
+  object cmd_OpenM4A: TButton
+    Left = 16
+    Height = 25
+    Hint = 'Select an M4A file to convert'
+    Top = 176
+    Width = 85
+    Caption = 'Open M4A'
+    TabOrder = 13
+    OnClick = cmd_OpenM4AClick
+    OnMouseEnter = HintToStatusBar
+    OnMouseLeave = RestoreStatusBar
+  end
+  object cmd_ConvertAIFF: TButton
+    Left = 144
+    Height = 25
+    Hint = 'Convert the selected audio file to an AIFF file'
+    Top = 144
+    Width = 122
+    Caption = 'Convert to (AIFF)'
+    Enabled = False
+    TabOrder = 14
+    OnClick = cmd_ConvertAIFFClick
+    OnMouseEnter = HintToStatusBar
+    OnMouseLeave = RestoreStatusBar
+  end
+  object cmd_ConvertM4A: TButton
+    Left = 144
+    Height = 25
+    Hint = 'Convert the selected audio file to an M4A file'
+    Top = 176
+    Width = 122
+    Caption = 'Convert to (M4A)'
+    Enabled = False
+    TabOrder = 15
+    OnClick = cmd_ConvertM4AClick
+    OnMouseEnter = HintToStatusBar
+    OnMouseLeave = RestoreStatusBar
+  end
+  object cmd_OpenOGA: TButton
+    Left = 16
+    Height = 25
+    Hint = 'Select an OGA file to convert'
+    Top = 208
+    Width = 85
+    Caption = 'Open OGA'
+    TabOrder = 16
+    OnClick = cmd_OpenOGAClick
+    OnMouseEnter = HintToStatusBar
+    OnMouseLeave = RestoreStatusBar
+  end
+  object cmd_OpenOGV: TButton
+    Left = 16
+    Height = 25
+    Hint = 'Select an OGV file to convert'
+    Top = 240
+    Width = 85
+    Caption = 'Open OGV'
+    TabOrder = 17
+    OnClick = cmd_OpenOGVClick
+    OnMouseEnter = HintToStatusBar
+    OnMouseLeave = RestoreStatusBar
+  end
+  object cmd_OpenAIF: TButton
+    Left = 16
+    Height = 25
+    Hint = 'Select an AIF file to convert'
+    Top = 272
+    Width = 85
+    Caption = 'Open AIF'
+    TabOrder = 18
+    OnClick = cmd_OpenAIFClick
+    OnMouseEnter = HintToStatusBar
+    OnMouseLeave = RestoreStatusBar
+  end
+  object cmd_OpenMP4: TButton
+    Left = 16
+    Height = 25
+    Hint = 'Select an MP4 file to convert'
+    Top = 304
+    Width = 85
+    Caption = 'Open MP4'
+    TabOrder = 19
+    OnClick = cmd_OpenMP4Click
+    OnMouseEnter = HintToStatusBar
+    OnMouseLeave = RestoreStatusBar
+  end
+  object cmd_ConvertOGA: TButton
+    Left = 144
+    Height = 25
+    Hint = 'Convert the selected audio file to an OGA file'
+    Top = 208
+    Width = 122
+    Caption = 'Convert to (OGA)'
+    Enabled = False
+    TabOrder = 20
+    OnClick = cmd_ConvertOGAClick
+    OnMouseEnter = HintToStatusBar
+    OnMouseLeave = RestoreStatusBar
+  end
+  object cmd_ConvertOGV: TButton
+    Left = 144
+    Height = 25
+    Hint = 'Convert the selected audio file to an OGV file'
+    Top = 240
+    Width = 122
+    Caption = 'Convert to (OGV)'
+    Enabled = False
+    TabOrder = 21
+    OnClick = cmd_ConvertOGVClick
+    OnMouseEnter = HintToStatusBar
+    OnMouseLeave = RestoreStatusBar
+  end
+  object cmd_ConvertAIF: TButton
+    Left = 144
+    Height = 25
+    Hint = 'Convert the selected audio file to an AIF file'
+    Top = 272
+    Width = 122
+    Caption = 'Convert to (AIF)'
+    Enabled = False
+    TabOrder = 22
+    OnClick = cmd_ConvertAIFClick
+    OnMouseEnter = HintToStatusBar
+    OnMouseLeave = RestoreStatusBar
+  end
+  object cmd_ConvertMP4: TButton
+    Left = 144
+    Height = 25
+    Hint = 'Convert the selected audio file to an MP4 file'
+    Top = 304
+    Width = 122
+    Caption = 'Convert to (MP4)'
+    Enabled = False
+    TabOrder = 23
+    OnClick = cmd_ConvertMP4Click
+    OnMouseEnter = HintToStatusBar
+    OnMouseLeave = RestoreStatusBar
+  end
+  object cmd_playInput: TButton
+    Left = 16
+    Height = 25
+    Hint = 'Play Input file'
+    Top = 368
+    Width = 85
+    Caption = 'Play!'
+    Enabled = False
+    TabOrder = 24
+    OnClick = cmd_playInputClick
+    OnMouseEnter = HintToStatusBar
+    OnMouseLeave = RestoreStatusBar
+  end
+  object Panel1: TPanel
+    Left = 120
+    Height = 313
+    Top = 16
+    Width = 4
+    BevelOuter = bvNone
+    BorderStyle = bsSingle
+    Caption = 'Panel1'
+    TabOrder = 25
+  end
+  object cmd_OpenMixed: TButton
+    Left = 16
+    Height = 25
+    Hint = 'Select any audio file(s) file to convert'
+    Top = 336
+    Width = 85
+    Caption = 'Open Mixed'
+    TabOrder = 26
+    OnClick = cmd_OpenMixedClick
+    OnMouseEnter = HintToStatusBar
+    OnMouseLeave = RestoreStatusBar
+  end
+  object cmd_Help: TBitBtn
+    Left = 266
+    Height = 30
+    Top = 440
+    Width = 75
+    Anchors = [akRight, akBottom]
+    DefaultCaption = True
+    Kind = bkHelp
+    TabOrder = 27
+    Visible = False
+    OnClick = cmd_HelpClick
+  end
+  object progbar: TProgressBar
+    Left = 16
+    Height = 24
+    Top = 440
+    Width = 196
+    Anchors = [akLeft, akBottom]
+    ParentShowHint = False
+    TabOrder = 28
+    BarShowText = True
+  end
+  object lbl_ProgressPercent: TLabel
+    Left = 216
+    Height = 15
+    Top = 444
+    Width = 22
+    Caption = '25%'
+    Visible = False
+  end
+  object dlg: TOpenDialog
+    DefaultExt = '.mp3'
+    Left = 8
+  end
+  object MainMenu1: TMainMenu
+    Left = 40
+    object mnuFile: TMenuItem
+      Caption = '&File'
+      object mnuFile_FFmpegDownload: TMenuItem
+        Caption = 'FFmpeg Download'
+        OnClick = mnuFile_FFmpegDownloadClick
+      end
+      object mnuFileSep: TMenuItem
+        Caption = '-'
+      end
+      object mnuFile_Exit: TMenuItem
+        Caption = 'E&xit'
+        ShortCut = 115
+        OnClick = CloseForm
+      end
+    end
+    object mnuLang: TMenuItem
+      Caption = 'Language'
+      object mnuLang_English: TMenuItem
+        Caption = 'English'
+        OnClick = mnuLang_EnglishClick
+      end
+      object mnuLang_Spanish: TMenuItem
+        Caption = 'Spanish'
+        OnClick = mnuLang_SpanishClick
+      end
+      object mnuLang_German: TMenuItem
+        Caption = 'German'
+        OnClick = mnuLang_GermanClick
+      end
+    end
+    object mnuHelp: TMenuItem
+      Caption = '&Help'
+      object mnuHelp_ReadMe: TMenuItem
+        Caption = 'ReadMe'
+        Enabled = False
+        OnClick = mnuHelp_ReadMeClick
+      end
+      object mnuHelp_Licence: TMenuItem
+        Caption = 'Licence'
+        Enabled = False
+        OnClick = mnuHelp_LicenceClick
+      end
+      object mnuHelp_sep: TMenuItem
+        Caption = '-'
+      end
+      object mnu_Help: TMenuItem
+        Caption = 'Help'
+        Visible = False
+        OnClick = cmd_HelpClick
+      end
+      object mnuHelp_About: TMenuItem
+        Caption = '&About...'
+        OnClick = mnuHelp_AboutClick
+      end
+    end
+  end
+  object tmr_Progress: TTimer
+    Enabled = False
+    Interval = 100
+    OnTimer = tmr_ProgressTimer
+    OnStartTimer = tmr_ProgressStartTimer
+    Left = 72
+  end
+end

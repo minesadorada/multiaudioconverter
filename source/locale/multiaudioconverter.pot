@@ -1,0 +1,602 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8"
+
+#: tmainform.caption
+msgid "mainform"
+msgstr ""
+
+#: tmainform.cmd_closeapp.hint
+msgctxt "tmainform.cmd_closeapp.hint"
+msgid "Close this Application"
+msgstr ""
+
+#: tmainform.cmd_convertaif.caption
+msgid "Convert to (AIF)"
+msgstr ""
+
+#: tmainform.cmd_convertaif.hint
+msgid "Convert the selected audio file to an AIF file"
+msgstr ""
+
+#: tmainform.cmd_convertaiff.caption
+msgid "Convert to (AIFF)"
+msgstr ""
+
+#: tmainform.cmd_convertaiff.hint
+msgid "Convert the selected audio file to an AIFF file"
+msgstr ""
+
+#: tmainform.cmd_convertflac.caption
+msgid "Convert to (FLAC)"
+msgstr ""
+
+#: tmainform.cmd_convertflac.hint
+msgid "Convert the selected audio file to a FLAC file"
+msgstr ""
+
+#: tmainform.cmd_convertm4a.caption
+msgid "Convert to (M4A)"
+msgstr ""
+
+#: tmainform.cmd_convertm4a.hint
+msgid "Convert the selected audio file to an M4A file"
+msgstr ""
+
+#: tmainform.cmd_convertmp3.caption
+msgid "Convert  to (MP3)"
+msgstr ""
+
+#: tmainform.cmd_convertmp3.hint
+msgid "Convert the selected audio file to an MP3 file"
+msgstr ""
+
+#: tmainform.cmd_convertmp4.caption
+msgid "Convert to (MP4)"
+msgstr ""
+
+#: tmainform.cmd_convertmp4.hint
+msgid "Convert the selected audio file to an MP4 file"
+msgstr ""
+
+#: tmainform.cmd_convertoga.caption
+msgid "Convert to (OGA)"
+msgstr ""
+
+#: tmainform.cmd_convertoga.hint
+msgid "Convert the selected audio file to an OGA file"
+msgstr ""
+
+#: tmainform.cmd_convertogg.caption
+msgid "Convert to (OGG)"
+msgstr ""
+
+#: tmainform.cmd_convertogg.hint
+msgid "Convert the selected audio file to an OGG file"
+msgstr ""
+
+#: tmainform.cmd_convertogv.caption
+msgid "Convert to (OGV)"
+msgstr ""
+
+#: tmainform.cmd_convertogv.hint
+msgid "Convert the selected audio file to an OGV file"
+msgstr ""
+
+#: tmainform.cmd_convertwav.caption
+msgid "Convert to (WAV)"
+msgstr ""
+
+#: tmainform.cmd_convertwav.hint
+msgid "Convert the selected audio file to a WAV file"
+msgstr ""
+
+#: tmainform.cmd_openaif.caption
+msgid "Open AIF"
+msgstr ""
+
+#: tmainform.cmd_openaif.hint
+msgid "Select an AIF file to convert"
+msgstr ""
+
+#: tmainform.cmd_openaiff.caption
+msgid "Open AIFF"
+msgstr ""
+
+#: tmainform.cmd_openaiff.hint
+msgid "Select an AIFF file to convert"
+msgstr ""
+
+#: tmainform.cmd_openflac.caption
+msgid "Open FLAC"
+msgstr ""
+
+#: tmainform.cmd_openflac.hint
+msgid "Select a FLAC file to convert"
+msgstr ""
+
+#: tmainform.cmd_openfolder.caption
+msgid "Show Output Folder"
+msgstr ""
+
+#: tmainform.cmd_openfolder.hint
+msgid "Open File manager to see file"
+msgstr ""
+
+#: tmainform.cmd_openm4a.caption
+msgid "Open M4A"
+msgstr ""
+
+#: tmainform.cmd_openm4a.hint
+msgid "Select an M4A file to convert"
+msgstr ""
+
+#: tmainform.cmd_openmixed.caption
+msgid "Open Mixed"
+msgstr ""
+
+#: tmainform.cmd_openmixed.hint
+msgid "Select any audio file(s) file to convert"
+msgstr ""
+
+#: tmainform.cmd_openmp3.caption
+msgid "Open MP3"
+msgstr ""
+
+#: tmainform.cmd_openmp3.hint
+msgid "Select an Mp3 file to convert"
+msgstr ""
+
+#: tmainform.cmd_openmp4.caption
+msgid "Open MP4"
+msgstr ""
+
+#: tmainform.cmd_openmp4.hint
+msgid "Select an MP4 file to convert"
+msgstr ""
+
+#: tmainform.cmd_openoga.caption
+msgid "Open OGA"
+msgstr ""
+
+#: tmainform.cmd_openoga.hint
+msgid "Select an OGA file to convert"
+msgstr ""
+
+#: tmainform.cmd_openogg.caption
+msgid "Open OGG"
+msgstr ""
+
+#: tmainform.cmd_openogg.hint
+msgid "Select an OGG file to convert"
+msgstr ""
+
+#: tmainform.cmd_openogv.caption
+msgid "Open OGV"
+msgstr ""
+
+#: tmainform.cmd_openogv.hint
+msgid "Select an OGV file to convert"
+msgstr ""
+
+#: tmainform.cmd_openwav.caption
+msgid "Open WAV"
+msgstr ""
+
+#: tmainform.cmd_openwav.hint
+msgid "Select a WAV file to convert"
+msgstr ""
+
+#: tmainform.cmd_playinput.caption
+msgctxt "tmainform.cmd_playinput.caption"
+msgid "Play!"
+msgstr ""
+
+#: tmainform.cmd_playinput.hint
+msgid "Play Input file"
+msgstr ""
+
+#: tmainform.cmd_playoutput.caption
+msgctxt "tmainform.cmd_playoutput.caption"
+msgid "Play!"
+msgstr ""
+
+#: tmainform.cmd_playoutput.hint
+msgid "Play converted file"
+msgstr ""
+
+#: tmainform.img_icon.hint
+msgid "Audio Converter written by minesadorada@Lazarus Forum"
+msgstr ""
+
+#: tmainform.lbl_infile.caption
+msgctxt "tmainform.lbl_infile.caption"
+msgid "No file opened yet"
+msgstr ""
+
+#: tmainform.lbl_infile.hint
+msgid "Original File"
+msgstr ""
+
+#: tmainform.lbl_outfile.caption
+msgctxt "tmainform.lbl_outfile.caption"
+msgid "No file converted yet"
+msgstr ""
+
+#: tmainform.lbl_outfile.hint
+msgid "Converted File"
+msgstr ""
+
+#: tmainform.lbl_progresspercent.caption
+msgid "25%"
+msgstr ""
+
+#: tmainform.mnufile.caption
+msgid "&File"
+msgstr ""
+
+#: tmainform.mnufile_exit.caption
+msgid "E&xit"
+msgstr ""
+
+#: tmainform.mnufile_ffmpegdownload.caption
+msgid "FFmpeg Download"
+msgstr ""
+
+#: tmainform.mnuhelp.caption
+msgid "&Help"
+msgstr ""
+
+#: tmainform.mnuhelp_about.caption
+msgid "&About..."
+msgstr ""
+
+#: tmainform.mnuhelp_licence.caption
+msgid "Licence"
+msgstr ""
+
+#: tmainform.mnuhelp_readme.caption
+msgid "ReadMe"
+msgstr ""
+
+#: tmainform.mnulang.caption
+msgid "Language"
+msgstr ""
+
+#: tmainform.mnulang_english.caption
+msgid "English"
+msgstr ""
+
+#: tmainform.mnulang_german.caption
+msgid "German"
+msgstr ""
+
+#: tmainform.mnulang_spanish.caption
+msgid "Spanish"
+msgstr ""
+
+#: tmainform.mnu_help.caption
+msgid "Help"
+msgstr ""
+
+#: tmainform.panel1.caption
+msgid "Panel1"
+msgstr ""
+
+#: treadmeform.caption
+msgid "README.TXT"
+msgstr ""
+
+#: umainform.c_appname
+msgid "Multi Audio Converter"
+msgstr ""
+
+#: umainform.rscmd_playinputclick1
+msgctxt "umainform.rscmd_playinputclick1"
+msgid "Sorry. Cannot play "
+msgstr ""
+
+#: umainform.rscmd_playinputclick2
+msgid " has been deleted"
+msgstr ""
+
+#: umainform.rscmd_playinputclick3
+msgid "Play "
+msgstr ""
+
+#: umainform.rscmd_playoutputclick1
+msgctxt "umainform.rscmd_playoutputclick1"
+msgid "Sorry. Cannot play "
+msgstr ""
+
+#: umainform.rscmd_playoutputclick2
+msgid "Playing "
+msgstr ""
+
+#: umainform.rscmd_playoutputclick3
+msgid "Unable to play "
+msgstr ""
+
+#: umainform.rscmd_playoutputclick4
+msgid " has been deleted?"
+msgstr ""
+
+#: umainform.rscmd_playoutputclick5
+msgid "Missing "
+msgstr ""
+
+#: umainform.rsconvertaudiofileto1
+msgctxt "umainform.rsconvertaudiofileto1"
+msgid "Converting "
+msgstr ""
+
+#: umainform.rsconvertaudiofileto10
+msgid "Unable to convert "
+msgstr ""
+
+#: umainform.rsconvertaudiofileto11
+msgctxt "umainform.rsconvertaudiofileto11"
+msgid "No file opened yet"
+msgstr ""
+
+#: umainform.rsconvertaudiofileto12
+msgid "Ready to Play "
+msgstr ""
+
+#: umainform.rsconvertaudiofileto13
+msgid ") files."
+msgstr ""
+
+#: umainform.rsconvertaudiofileto14
+msgid " Last: "
+msgstr ""
+
+#: umainform.rsconvertaudiofileto17
+msgid " files converted. Ready to Play "
+msgstr ""
+
+#: umainform.rsconvertaudiofileto18
+msgid "If you are ripping mp3 audio from an mp4 movie,"
+msgstr ""
+
+#: umainform.rsconvertaudiofileto19
+msgid "it may take a minute or two, and meanwhile"
+msgstr ""
+
+#: umainform.rsconvertaudiofileto2
+msgctxt "umainform.rsconvertaudiofileto2"
+msgid "No file converted yet"
+msgstr ""
+
+#: umainform.rsconvertaudiofileto20
+msgctxt "umainform.rsconvertaudiofileto20"
+msgid " - the app will appear unresponsive."
+msgstr ""
+
+#: umainform.rsconvertaudiofileto21
+msgctxt "umainform.rsconvertaudiofileto21"
+msgid "You may need to be patient!"
+msgstr ""
+
+#: umainform.rsconvertaudiofileto22
+msgctxt "umainform.rsconvertaudiofileto22"
+msgid "Continue with this conversion?"
+msgstr ""
+
+#: umainform.rsconvertaudiofileto3
+msgid "The following file(s) were not converted"
+msgstr ""
+
+#: umainform.rsconvertaudiofileto4
+msgid "Same formats: ("
+msgstr ""
+
+#: umainform.rsconvertaudiofileto5
+msgid " and "
+msgstr ""
+
+#: umainform.rsconvertaudiofileto6
+msgid "Working.."
+msgstr ""
+
+#: umainform.rsconvertaudiofileto7
+msgctxt "umainform.rsconvertaudiofileto7"
+msgid "Converting "
+msgstr ""
+
+#: umainform.rsconvertaudiofileto8
+msgid " to "
+msgstr ""
+
+#: umainform.rsconvertaudiofileto9
+msgid "Convert to ("
+msgstr ""
+
+#: umainform.rsconvertaudiofiletoa1
+msgid " files"
+msgstr ""
+
+#: umainform.rsformcreate1
+msgctxt "umainform.rsformcreate1"
+msgid "Welcome to "
+msgstr ""
+
+#: umainform.rsformcreate10
+msgid "Unpacking bundled "
+msgstr ""
+
+#: umainform.rsformcreate11
+msgid "Click OK and wait.. (it may take a short while)"
+msgstr ""
+
+#: umainform.rsformcreate12
+msgid "Unpacking "
+msgstr ""
+
+#: umainform.rsformcreate13
+msgid "OK. All Done - I unzipped my copy of "
+msgstr ""
+
+#: umainform.rsformcreate14
+msgid " V9 for you"
+msgstr ""
+
+#: umainform.rsformcreate15
+msgid "(You won't have to do this again)"
+msgstr ""
+
+#: umainform.rsformcreate2
+msgid "Don't worry - Not An Error!"
+msgstr ""
+
+#: umainform.rsformcreate3
+msgid "Cannot find"
+msgstr ""
+
+#: umainform.rsformcreate4
+msgid "Possible Solution"
+msgstr ""
+
+#: umainform.rsformcreate5
+msgid "Click \""
+msgstr ""
+
+#: umainform.rsformcreate6
+msgid "\" on the File menu to download latest version"
+msgstr ""
+
+#: umainform.rsformcreate7
+msgid "(only download LGPL versions) Then put "
+msgstr ""
+
+#: umainform.rsformcreate8
+msgid " in the /lgpl folder"
+msgstr ""
+
+#: umainform.rsformcreate9
+msgid "Or.. would you like me to unzip a bundled copy (V9) for you?"
+msgstr ""
+
+#: umainform.rsformdropfiles1
+msgid "No file was recognised as a valid audio file."
+msgstr ""
+
+#: umainform.rsformdropfiles2
+#, object-pascal-format
+msgctxt "umainform.rsformdropfiles2"
+msgid "%d files can be converted."
+msgstr ""
+
+#: umainform.rsmakeabout1
+msgid " by minesadorada V"
+msgstr ""
+
+#: umainform.rsmakeabout2
+msgid "Compiled using FreePascal V"
+msgstr ""
+
+#: umainform.rsmakeabout3
+msgid " Lazarus V"
+msgstr ""
+
+#: umainform.rsmakeabout4
+msgid " Edition)"
+msgstr ""
+
+#: umainform.rsmakeabout5
+msgid "FFmpeg is a trademark of Fabrice Bellard, originator of the FFmpeg project."
+msgstr ""
+
+#: umainform.rsmakeabout6
+msgid "This software uses libraries from the FFmpeg project under the LGPLv2.1"
+msgstr ""
+
+#: umainform.rsmakeabout7
+msgid "Use in your code abiding with the ffmpeg licence conditions"
+msgstr ""
+
+#: umainform.rsmakeabout8
+msgid "Download source and binaries here:"
+msgstr ""
+
+#: umainform.rsmakeabout9
+msgid "About "
+msgstr ""
+
+#: umainform.rsmnuhelp_licenceclick1
+#, object-pascal-format
+msgid "Cannot load resource named %s"
+msgstr ""
+
+#: umainform.rsopenaudio1
+msgid "Audio file|"
+msgstr ""
+
+#: umainform.rsopenaudio10
+msgid "AIF files|*.aif"
+msgstr ""
+
+#: umainform.rsopenaudio11
+msgid "MP4 files|*.mp4"
+msgstr ""
+
+#: umainform.rsopenaudio12
+msgid "No files were recognised as a valid audio file."
+msgstr ""
+
+#: umainform.rsopenaudio13
+#, object-pascal-format
+msgid "%d file can be converted."
+msgstr ""
+
+#: umainform.rsopenaudio14
+#, object-pascal-format
+msgctxt "umainform.rsopenaudio14"
+msgid "%d files can be converted."
+msgstr ""
+
+#: umainform.rsopenaudio2
+msgid "Mp3 files|*.mp3"
+msgstr ""
+
+#: umainform.rsopenaudio3
+msgid "Wav files|*.wav"
+msgstr ""
+
+#: umainform.rsopenaudio4
+msgid "FLAC files|*.flac"
+msgstr ""
+
+#: umainform.rsopenaudio5
+msgid "OGG files|*.ogg"
+msgstr ""
+
+#: umainform.rsopenaudio6
+msgid "AIFF files|*.aiff"
+msgstr ""
+
+#: umainform.rsopenaudio7
+msgid "M4A files|*.m4a"
+msgstr ""
+
+#: umainform.rsopenaudio8
+msgid "OGA files|*.oga"
+msgstr ""
+
+#: umainform.rsopenaudio9
+msgid "OGV files|*.ogv"
+msgstr ""
+
+#: umainform.rsrestorestatusbar1
+msgctxt "umainform.rsrestorestatusbar1"
+msgid "Welcome to "
+msgstr ""
+
+#: umainform.rsunzipffmpeg1
+msgid "Could not locate"
+msgstr ""
+
+#: umainform.rsunzipffmpeg2
+#, object-pascal-format
+msgid "Sorry.  Could not unzip %s"
+msgstr ""
+

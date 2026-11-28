@@ -1,0 +1,35 @@
+object ReadmeForm: TReadmeForm
+  Left = 528
+  Height = 624
+  Top = 341
+  Width = 800
+  Caption = 'README.TXT'
+  ClientHeight = 624
+  ClientWidth = 800
+  Position = poMainFormCenter
+  LCLVersion = '5.0.1.0'
+  OnCreate = FormCreate
+  object cmd_Close: TBitBtn
+    Left = 363
+    Height = 30
+    Top = 576
+    Width = 75
+    DefaultCaption = True
+    Kind = bkClose
+    ModalResult = 11
+    TabOrder = 0
+  end
+  object memo_readme: TMemo
+    Left = 20
+    Height = 544
+    Top = 20
+    Width = 760
+    Align = alTop
+    BorderSpacing.Around = 20
+    BorderSpacing.InnerBorder = 10
+    BorderStyle = bsNone
+    Color = clForm
+    ScrollBars = ssAutoVertical
+    TabOrder = 1
+  end
+end
